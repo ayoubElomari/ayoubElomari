@@ -1,16 +1,15 @@
-## Hi there 👋
+# Ayoub El Omari
 
-<!--
-**ayoubElomari/ayoubElomari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer and Computer Science student, based in France. Self-taught since 2020.
 
-Here are some ideas to get you started:
+I build complete systems, not just interfaces: the frontend, the backend, and the automation that connects them. Most of what I work on ends up being about running unattended and at scale, rather than needing someone to babysit it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+
+React · React Native · Node.js · Python · REST APIs
+
+## Elsewhere
+
+Portfolio: [portfolio-rndr1.vercel.app](https://portfolio-rndr1.vercel.app)
+
+Currently open to part-time work in tech.
