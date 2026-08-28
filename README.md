@@ -10,6 +10,6 @@ React · React Native · Node.js · Python · REST APIs
 
 ## Elsewhere
 
-Portfolio: [portfolio-rndr1.vercel.app](https://portfolio-rndr1.vercel.app)
+Portfolio: [www.ayoubelomari.online](https://www.ayoubelomari.online/)
 
 Currently open to part-time work in tech.
