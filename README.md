@@ -1,12 +1,21 @@
 # Ayoub El Omari
 
-Full-stack developer and Computer Science student, based in France. Self-taught since 2020.
+Full-stack developer. I build software, not just websites: systems that make other software scalable and easy to work with.
 
-I build complete systems, not just interfaces: the frontend, the backend, and the automation that connects them. Most of what I work on ends up being about running unattended and at scale, rather than needing someone to babysit it.
+I don't start from the interface. I start from the process it's supposed to replace, what's manual, what's error-prone, what someone's doing by hand that a system could do better. Give me a repetitive process and I'd rather spend a week automating it than a year doing it manually.
+
+If a computer can do it, it shouldn't be my job to do it twice.
 
 ## Stack
 
-React · React Native · Node.js · Python · REST APIs
+**Web & Mobile** — React, React Native, Node.js
+
+**Automation & Scripting** — Python
+
+**Video & Low-Level** — FFmpeg, WebCodecs, CEF
+
+**Integration** — REST APIs, Git
+
 
 ## Elsewhere
 
