@@ -8,8 +8,6 @@ Software developer. I mostly build video engines and web apps.
 
 A rendering engine that turns a JSON file into a video, built to make videos automatically at scale. Every frame is computed on its own, without needing the one before it, so a render can be split and run in parallel.
 
-[![Rendr's browser edition drawing a video frame, with its player, live stats and composition JSON](https://raw.githubusercontent.com/ayoubElomari/Rendr-Web/main/docs/demo.jpg)](https://github.com/ayoubElomari/Rendr-Web)
-
 I wrote v1, v2 and the browser edition by hand. v3 was built with the help of Claude: I made the design decisions, tested it and pushed on speed and correctness. On my machine (Ryzen 5 5600G, Docker, no graphics card), v3.1.0 renders its showcase video at 61 fps, for the whole render at default settings.
 
 The current engine is private. Two earlier parts are open to read:
